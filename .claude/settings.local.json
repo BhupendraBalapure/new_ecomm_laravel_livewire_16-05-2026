@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"D:\\\\Laravel\\\\ecomm\" -Force)",
+      "Bash(Select-Object Name, FullName)",
+      "Bash(Get-ChildItem -Path \"D:\\\\Laravel\\\\ecomm\\\\resources\\\\views\" -Recurse -Filter \"*.blade.php\")",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(xargs wc -l)"
+    ]
+  }
+}
