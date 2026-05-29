@@ -5,7 +5,9 @@
       "Bash(Select-Object Name, FullName)",
       "Bash(Get-ChildItem -Path \"D:\\\\Laravel\\\\ecomm\\\\resources\\\\views\" -Recurse -Filter \"*.blade.php\")",
       "Bash(Select-Object -ExpandProperty FullName)",
-      "Bash(xargs wc -l)"
+      "Bash(xargs wc -l)",
+      "Bash(Get-ChildItem *)",
+      "PowerShell(if \\(Test-Path \"D:\\\\Laravel\\\\ecomm\\\\resources\\\\views\\\\components\"\\) { Get-ChildItem -Path \"D:\\\\Laravel\\\\ecomm\\\\resources\\\\views\\\\components\" -Recurse | ForEach-Object { $_.FullName } } else { Write-Host \"Components directory does not exist\" })"
     ]
   }
 }
